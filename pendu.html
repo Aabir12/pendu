@@ -1,0 +1,69 @@
+ <!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pendu</title>
+    <style>
+        .souligne {
+            padding: 1em;
+            margin: 4px;
+            border-bottom: 1px solid black;
+        }
+        .mt-4{
+            margin-top: 4em;
+        }
+        .red-700{
+            font-size: 10em;
+            color: red;
+            text-align: center;
+            
+        }
+        .hide-div, .victory-hide{
+            display: none;
+        }
+        .btn-back{
+            padding: 1em 3em;
+            border-radius: 16px;
+            background: rgb(254, 255, 252);
+            font-size: .5em;
+            color: black;
+            box-shadow: inset 4px 4px 2px blue;
+            cursor: pointer;
+
+        }
+        .victory-hide{
+            text-align: center;
+            font-size: 3em;
+            color: green;
+        }
+    </style>
+</head>
+<body>
+   <div class="show-div">
+     <h1>Le Pendu</h1>
+   <form >
+        <label for="mot">Mot à deviner</label>
+        <input type="text" name="mot" id="mot">
+        <button type="submit">Commencer le jeu</button>
+   </form>
+ 
+    <p class="mystere"></p>
+    <div>
+        <p class="entree"></p>
+        <button class="mt-4" id="btn">Submit</button>
+    </div>
+    <p class="life"></p>
+    <p class="restant"></p>
+   </div>
+    <div class="victory-hide">
+        <h1>victory</h1>
+        <button onclick="reload()" class="btn-back">recommence le jeu</button>
+    </div>
+   <div class="hide-div">
+    <h1 class="red-700">game over </h1>
+    <button onclick="reload()" class="btn-back">recommence le jeu</button>
+   </div>
+    <script src="exo.js"></script>
+</body>
+</html>
